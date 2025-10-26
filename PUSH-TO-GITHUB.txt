@@ -1,0 +1,33 @@
+🚀 PUSH YOUR CODE TO GITHUB - FOLLOW THESE STEPS:
+
+Step 1: Create a GitHub Repository
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+1. Go to: https://github.com/new
+2. Repository name: axiom-learning-labs (or any name you like)
+3. Description (optional): "AI-powered learning platform with adaptive features"
+4. Visibility: Choose Public or Private
+5. DO NOT initialize with README, .gitignore, or license (we already have these)
+6. Click "Create repository"
+
+Step 2: After creating the repository, run these commands:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+cd /Users/shruthisenthilarasu/Desktop/axoim_ai
+
+# Add your GitHub repository (replace USERNAME and REPO-NAME)
+git remote add origin https://github.com/USERNAME/REPO-NAME.git
+
+# Push your code
+git branch -M main
+git push -u origin main
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+IMPORTANT: Replace USERNAME and REPO-NAME with your actual GitHub username and repository name!
+
+Example:
+If your username is "johnsmith" and repo is "axiom-learning-labs", use:
+git remote add origin https://github.com/johnsmith/axiom-learning-labs.git
+
+After pushing, you can deploy to Render and Netlify following the guides in RENDER-DEPLOY-GUIDE.md
+

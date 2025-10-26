@@ -1,0 +1,23 @@
+✅ EASIEST WAY TO PUSH YOUR CODE:
+
+1. Open a NEW Terminal window
+2. Copy and paste this command:
+
+cd /Users/shruthisenthilarasu/Desktop/axoim_ai && gh auth login && git push -u origin main
+
+This will:
+- Prompt you to sign in to GitHub
+- Push your code automatically
+- You'll see your code at https://github.com/shruthisenthila/axiom_ai
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+After pushing successfully ✅
+
+Next: Go to https://render.com to deploy your backend!
+
+Follow the steps in: RENDER-DEPLOY-GUIDE.md
+
+Your repository is ready at:
+https://github.com/shruthisenthila/axiom_ai
+

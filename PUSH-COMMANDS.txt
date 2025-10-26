@@ -1,0 +1,39 @@
+🚀 PUSH YOUR CODE TO GITHUB
+
+Open your Terminal and run these commands:
+
+cd /Users/shruthisenthilarasu/Desktop/axoim_ai
+
+git push -u origin main
+
+When prompted for username and password:
+- Username: shruthisenthila
+- Password: Use a GitHub Personal Access Token (see below)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+HOW TO CREATE GITHUB PERSONAL ACCESS TOKEN:
+
+1. Go to: https://github.com/settings/tokens
+2. Click "Generate new token" → "Generate new token (classic)"
+3. Name it: "axiom-ai-deployment"
+4. Check "repo" (all checkboxes under repo)
+5. Click "Generate token"
+6. COPY the token (you won't see it again!)
+7. When pushing, use the TOKEN as your password
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+OR USE GITHUB CLI (EASIER):
+
+brew install gh
+gh auth login
+git push -u origin main
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+After pushing successfully, you'll see your code at:
+https://github.com/shruthisenthila/axiom_ai
+
+Then you can deploy to Render and Netlify!
+
